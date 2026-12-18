@@ -81,6 +81,17 @@ El reporte HTML se genera automáticamente en `reports/report.html`.
 
 ---
 
+## Cómo adaptarlo a otro sitio web
+
+La arquitectura POM permite reutilizar el motor de ejecución y la evidencia sin reescribir todo el proyecto:
+
+* **URL y entorno:** Ajusta la URL base en `pages/base_page.py` (o parametrizarla por entorno/variable).
+* **Selectores y acciones:** Actualiza los localizadores (`[data-test='...']` o equivalentes) y métodos en `pages/login_page.py`, `pages/inventory_page.py` y `pages/checkout_page.py`.
+* **Datos de prueba:** Reemplaza las filas de `data/test_users.csv` con cuentas, roles y casos negativos del nuevo sistema.
+* **Reglas y aserciones:** Revisa `tests/` para alinear validaciones de negocio, impuestos/totales y marcadores (`@smoke`, `@regression`).
+
+---
+
 ## Autor
 
 **Ashley Toloza** — QA Automation / Software Testing
