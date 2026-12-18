@@ -58,13 +58,11 @@ Durante el diseño de esta suite se utilizaron copilotos de IA como apoyo para:
 
 ```bash
 # 1. Clonar el repositorio
-git clone [https://github.com/ashley-toloza/qa-e2e-playwright-ecommerce.git](https://github.com/ashley-toloza/qa-e2e-playwright-ecommerce.git)
-cd qa-e2e-playwright-ecommerce
+git clone https://github.com/ashley-toloza/qa-e2e-playwright-ecommerce.git
 
-# 2. Crear y activar entorno virtual
+# 2. Crear y activar entorno virtual (Bash)
 python -m venv .venv
-# Windows (PowerShell): .\.venv\Scripts\Activate.ps1
-# Linux / macOS: source .venv/bin/activate
+source .venv/Scripts/activate   # Git Bash en Windows (en Linux/macOS: source .venv/bin/activate)
 
 # 3. Instalar dependencias y navegador
 pip install -r requirements.txt
@@ -75,6 +73,7 @@ pytest
 
 # O solo pruebas de humo (@smoke)
 pytest -m smoke
+
 ```
 
 El reporte HTML se genera automáticamente en `reports/report.html`.
